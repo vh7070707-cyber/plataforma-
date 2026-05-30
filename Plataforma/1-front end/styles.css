@@ -1,0 +1,68 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a1a, #3a3a3a, #555555);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formCadastro {
+    background: #222;
+    padding: 35px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.formCadastro h1 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.formCadastro input[type="text"],
+.formCadastro input[type="email"],
+.formCadastro input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background: #333;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+}
+
+.formCadastro input::placeholder {
+    color: #aaa;
+}
+
+.formCadastro input:focus {
+    border-color: #888;
+}
+
+.formCadastro input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #666;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formCadastro input[type="submit"]:hover {
+    background: #888;
+    transform: scale(1.03);
+}
